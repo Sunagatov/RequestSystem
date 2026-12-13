@@ -2,6 +2,8 @@
 
 A Spring Boot application for managing requests and users through web pages and a REST API.
 
+> **Historical example · 2020.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -48,13 +50,3 @@ The default HTTP port is `8080`.
 - [Security configuration](src/main/java/com/zufar/requestsystem/configuration/SecurityConfig.java): access rules.
 
 Hibernate is configured with `ddl-auto=update`; use a dedicated local database.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
