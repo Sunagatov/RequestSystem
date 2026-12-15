@@ -4,8 +4,8 @@ spring:
     suffix: .ftl
   datasource:
     url: 'jdbc:postgresql://localhost:5432/requestsystem'
-    username: 'Zufar'
-    password: 'zufar'
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
     driver-class-name: org.postgresql.Driver
     hikari:
       connectionTimeout: 20000
@@ -18,8 +18,8 @@ spring:
         dialect: 'org.hibernate.dialect.PostgreSQLDialect'
   security:
     user:
-      name:     zufar
-      password: zufar
+      name: ${SPRING_SECURITY_USER_NAME}
+      password: ${SPRING_SECURITY_USER_PASSWORD}
       roles:    admin
   banner:
     location: 'classpath:/banner.txt'
