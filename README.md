@@ -1,14 +1,33 @@
-# Request System
+<div align="center">
+  <h1>Request System</h1>
+  <p><strong>📋 Manage requests and users through FreeMarker pages and a Spring Boot REST API.</strong></p>
+  <p>
+    <a href="#run-locally">🚀 Run locally</a> ·
+    <a href="#code-map">🗂️ Code map</a> ·
+    <a href="src/main/java/com/zufar/requestsystem/configuration/SecurityConfig.java">🛡️ Access rules</a> ·
+    <a href="https://github.com/Sunagatov/RequestSystem/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="pom.xml"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-357A38?style=flat-square"></a>
+    <a href="pom.xml"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Spring Boot application for managing requests and users through web pages and a REST API.
+> 🕰️ **2020 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2020.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🧭 Compare the two interfaces
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+| Record | Browser view | JSON collection |
+| --- | --- | --- |
+| Requests | [/requests](src/main/java/com/zufar/requestsystem/uicontroller/RequestUIController.java) | [/api/requests](src/main/java/com/zufar/requestsystem/restcontroller/RequestController.java) |
+| Users | [/users](src/main/java/com/zufar/requestsystem/uicontroller/UserUIController.java) | [/api/users](src/main/java/com/zufar/requestsystem/restcontroller/UserController.java) |
+
+Create a fictional request through the form. With an authorised session, look up its ID in the JSON collection and compare the fields with the page. Follow [the request service](src/main/java/com/zufar/requestsystem/service/RequestService.java) to see how both interfaces reach persistence.
 
 ## Features
 
